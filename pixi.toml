@@ -1,0 +1,49 @@
+[workspace]
+name = "yolov11-realtime"
+version = "2.2.0"
+description = "YOLOv11 实时识别 - 科研增强版"
+authors = ["polaris"]
+channels = ["conda-forge"]
+platforms = ["win-64"]
+
+[system-requirements]
+cuda = "12.4"
+
+[dependencies]
+# ── 核心 AI 引擎 (conda-forge GPU版，含 CUDA 12.4) ──
+python                     = "3.11.*"
+pytorch-gpu               = ">=2.4,<2.7"
+torchvision                = ">=0.19,<2.0"
+ultralytics               = ">=8.3.30"
+
+# ── GUI & 图像 ──
+pyqt                       = ">=5.15.10,<6"
+opencv                     = ">=4.8"
+pillow                    = ">=10.0,<12"
+numpy                     = ">=1.26,<2.0"
+
+# ── 数据 & 导出 ──
+pandas                     = ">=2.2"
+openpyxl                   = ">=3.1"
+matplotlib-base           = ">=3.9"
+
+# ── 视频处理 ──
+moviepy                   = ">=1.0"
+mss                        = ">=9.0"
+
+# ── 系统 & 网络 ──
+pywin32                   = ">=306"
+requests                  = ">=2.32"
+tqdm                      = ">=4.66"
+pyyaml                    = ">=6.0"
+
+# ── 科研功能新增 ──
+scipy                     = ">=1.13"
+seaborn                   = ">=0.13"
+
+[pypi-dependencies]
+filterpy                  = ">=1.4.5"  # 卡尔曼滤波（conda-forge 无此包，PyPI最高1.4.5）
+
+[tasks]
+start = "python app.py"
+test = "python -c \"import sys; sys.path.insert(0,'.'); exec(open('src/biomechanics.py').read().split('if __name__')[0])\""
