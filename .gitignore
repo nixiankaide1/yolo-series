@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.conda/
+
+# 运行时环境
+py311/
+.pixi/
+_internal/
+build/
+
+# 二进制
+*.dll
+*.exe
+*.lib
+*.7z
+*.zip
+*.rar
+*.so
+*.bin
+
+# 模型权重
+*.pt
+*.onnx
+*.engine
+*.pth
+*.ckpt
+*.safetensors
+*.wts
+
+# 数据与输出
+my_dataset/
+datasets/
+detection_results/
+output/
+exports/
+hand-keypoints/
+inference/
+runs/
+data/
+
+# 个人配置
+.claude/
+.DS_Store
+.idea/
+.vscode/
+.github/
