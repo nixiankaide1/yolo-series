@@ -1,0 +1,27 @@
+ultralytics
+gradio>=5.0.0
+opencv-python
+numpy>=1.23.0,<2.0.0
+scikit-learn
+openpyxl
+pyyaml
+scipy
+matplotlib
+onnxruntime-gpu
+torch>=2.0.0
+torchvision
+# ─────────────────────────────────────────────────────────────────────────
+# GPU (CUDA 12.x) 安装命令（根据本机 CUDA 版本选一行手动执行）：
+#
+#   CUDA 11.8:
+#   pip install torch==2.1.2+cu118 torchvision==0.16.2+cu118 --index-url https://download.pytorch.org/whl/cu118
+#
+#   CUDA 12.1:
+#   pip install torch==2.1.2+cu121 torchvision==0.16.2+cu121 --index-url https://download.pytorch.org/whl/cu121
+#
+#   CUDA 12.4（推荐 RTX 4060）：
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#
+#   CPU 仅计算：
+#   pip install torch torchvision torchaudio
+# ─────────────────────────────────────────────────────────────────────────
